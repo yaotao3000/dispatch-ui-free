@@ -34,7 +34,9 @@ The sample uses a 960×640 canvas with canvas scaling. The host game provides pa
 
 ## Optional full kit
 
-[Dispatch UI on itch.io](https://yaotao3000.itch.io/dispatch-ui?utm_source=github&utm_medium=readme&utm_campaign=dispatch-free) costs US$4.90 or more. It adds a night Theme, title menu, preferences panel, confirmation dialog, complete showcase and integration guide. You do not need the full kit to use this sample.
+The [free Paper Theme sample](https://small-hours-assets.vercel.app/downloads/dispatch-ui-0.2-free-sample.zip) is a separate 0.2 project with one complete style and 16 scene examples. The pause-menu sample in this repository remains available above.
+
+[Dispatch UI 0.2 on itch.io](https://yaotao3000.itch.io/dispatch-ui?utm_source=github&utm_medium=readme&utm_campaign=dispatch-free) costs US$4.90 or more and includes 30 ready-to-assign Godot Themes. The separate [eight-system Godot 4.6 bundle](https://itch.io/s/230500/small-hours-godot-46-systems-launch-sale) is US$14.90 through December 19, 2026 at 16:00 UTC (December 20 at 00:00 Beijing time).
 
 ## More Godot examples from Small Hours
 
