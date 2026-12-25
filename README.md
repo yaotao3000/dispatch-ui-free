@@ -36,13 +36,13 @@ The sample uses a 960×640 canvas with canvas scaling. The host game provides pa
 
 The [free Paper Theme sample](https://small-hours-assets.vercel.app/downloads/dispatch-ui-0.2-free-sample.zip) is a separate 0.2 project with one complete style and 16 scene examples. The pause-menu sample in this repository remains available above.
 
-[Dispatch UI 0.2 on itch.io](https://yaotao3000.itch.io/dispatch-ui?utm_source=github&utm_medium=readme&utm_campaign=dispatch-free) costs US$4.90 or more and includes 30 ready-to-assign Godot Themes. The separate [eight-system Godot 4.6 bundle](https://itch.io/s/230500/small-hours-godot-46-systems-launch-sale) is US$14.90 through December 19, 2026 at 16:00 UTC (December 20 at 00:00 Beijing time).
+[Dispatch UI 0.2 on itch.io](https://yaotao3000.itch.io/dispatch-ui?utm_source=github&utm_medium=readme&utm_campaign=dispatch-free) costs US$4.90 or more and includes 30 ready-to-assign Godot Themes. Browse more [free Godot 4 starters & live browser demos](https://small-hours-assets.vercel.app/free).
 
 ## More Godot examples from Small Hours
 
 Building a 2D map? The [clickable map markers tutorial and free Godot project](https://small-hours-assets.vercel.app/guides/godot-map-markers?utm_source=github_dispatch_map) include four PNG markers and show how to update a label when a marker is clicked.
 
-**Putting a world map together?** [Play the complete Godot world map and download its editable project](https://small-hours-assets.vercel.app/guides/godot-world-map?utm_source=github_dispatch_map). It shows a route made from tiles, terrain symbols and a locked destination. The guide includes the asset list and the November sale link.
+**Putting a world map together?** [Play the complete Godot world map and download its editable project](https://small-hours-assets.vercel.app/guides/godot-world-map?utm_source=github_dispatch_map). It shows a route made from tiles, terrain symbols and a locked destination. The guide includes the full asset list and Godot 4 setup notes.
 
 ## License, provenance and feedback
 
